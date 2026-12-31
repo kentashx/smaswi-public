@@ -144,7 +144,7 @@
 
         /* Hero */
         .hero {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -154,10 +154,22 @@
         }
 
         .hero h1 {
-            font-size: clamp(4rem, 12vw, 10rem);
+            font-size: clamp(4rem, min(12vw, 18vh), 10rem);
             position: relative;
             z-index: 2;
             line-height: 1.05;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content p {
+            max-width: 30em;
+            margin: 1.5rem 0;
+            color: var(--text-color);
+            text-shadow: 0 1px 5px var(--bg-color);
         }
 
         .hero h1 span {
@@ -411,20 +423,20 @@
             background: #050505;
         }
 
-        #google-login {
+        .login-info {
             max-width: 42rem;
             margin: 0 auto 1rem;
             text-align: left;
             scroll-margin-top: 7rem;
         }
 
-        #google-login h2 {
+        .login-info h2 {
             font-size: 1.25rem;
             line-height: 1.5;
             margin-bottom: 0.75rem;
         }
 
-        #google-login p {
+        .login-info p {
             max-width: none;
             font-size: 1rem;
             margin-top: 0.5rem;
@@ -505,6 +517,9 @@
             .hero {
                 padding-top: 8rem;
             }
+            .hero h1 {
+                font-size: min(14.5vw, 4rem);
+            }
             .feature-images {
                 height: 400px;
             }
@@ -530,6 +545,7 @@
                         <span>記録する。</span>
                         <span class="highlight">超えていく。</span>
                     </h1>
+                    <p>スマスイは、水泳の練習やレースのタイムを記録するアプリです。泳いだ距離や自己ベストの変化を振り返れます。</p>
                 </div>
                 <div class="hero-images">
                     <img src="features/スマスイ_スクショ_iphoneフレーム付き/1.png" alt="スマスイ App Hero Image">
@@ -634,10 +650,15 @@
             </section>
         </main>
         <footer>
-            <section id="google-login" aria-labelledby="google-login-title">
+            <section class="login-info" id="google-login" aria-labelledby="google-login-title">
                 <h2 id="google-login-title">Google でログインした後の通知</h2>
                 <p>スマスイで「Google でログイン」を使うと、Google からの通知に <strong>qbcgigkrbywjrcwynwue.supabase.co</strong> と表示されることがあります。これはスマスイがログインに使っている認証サービス（Supabase）のドメインです。</p>
                 <p>ログインに心当たりがない場合は、<a href="https://support.google.com/accounts/answer/2590353?hl=ja">Google の案内</a>に沿って、ログインした日時や端末を確認してください。</p>
+            </section>
+            <section class="login-info" aria-labelledby="google-account-title">
+                <h2 id="google-account-title">練習記録の引き継ぎと個人情報</h2>
+                <p>スマスイに Google アカウントを連携すると、機種変更後も同じアカウントでログインして記録を引き継げます。メールアドレスとアカウントの識別子は本人確認に使います。名前と写真はプロフィールの初期設定に使うことがあります。</p>
+                <p>AIコーチは練習記録をもとにメニューを提案します。泳ぎの分析には自分で選んだ水泳動画を使います。Google でのログイン時に受け取ったプロフィール写真を AI で加工したり、画像や動画の生成に使ったりすることはありません。</p>
             </section>
             <nav aria-label="スマスイの規約とポリシー">
                 <a href="/privacy_policy.html">プライバシーポリシー</a>
