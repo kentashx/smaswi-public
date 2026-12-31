@@ -16,7 +16,7 @@
         <meta name="description" content="スマスイは、水泳と筋トレの練習を一括管理する水泳専用アプリです。AIコーチによる練習メニュー提案や振り返り、ワールドポイントの確認、フォームの動画比較など、マスターズやフィンスイミングに取り組む全てのスイマーの実力向上をサポートします。">
         <meta name="keywords" content="スマスイ, 水泳アプリ, 筋トレ, 練習メニュー, 水泳記録管理, マスターズ水泳, フィンスイミング, AIコーチ, フォーム分析">
         <!-- OGP Tags -->
-        <meta property="og:site_name" content="スマスイ - ">
+        <meta property="og:site_name" content="スマスイ">
         <meta property="og:title" content="スマスイ | 水泳・筋トレの練習メニューと記録を一元管理するアプリ">
         <meta property="og:description" content="AIコーチのサポートやレース動画比較など、水泳競技者のための便利機能が満載。スマスイで自己ベスト更新を目指そう！">
         <meta property="og:type" content="website">
@@ -411,6 +411,48 @@
             background: #050505;
         }
 
+        #google-login {
+            max-width: 42rem;
+            margin: 0 auto 1rem;
+            text-align: left;
+            scroll-margin-top: 7rem;
+        }
+
+        #google-login h2 {
+            font-size: 1.25rem;
+            line-height: 1.5;
+            margin-bottom: 0.75rem;
+        }
+
+        #google-login p {
+            max-width: none;
+            font-size: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        #google-login strong {
+            color: var(--text-color);
+            overflow-wrap: anywhere;
+        }
+
+        footer a {
+            display: inline-block;
+            color: var(--accent-color);
+            text-underline-offset: 0.25em;
+        }
+
+        footer nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        footer nav a {
+            padding: 0.75rem 0;
+        }
+
         @media (max-width: 1024px) {
             .grid-layout, .grid-layout.reverse {
                 grid-template-columns: 1fr;
@@ -592,7 +634,16 @@
             </section>
         </main>
         <footer>
-            <p>&copy; 2026 スマスイ - . All rights reserved.</p>
+            <section id="google-login" aria-labelledby="google-login-title">
+                <h2 id="google-login-title">Google でログインした後の通知</h2>
+                <p>スマスイで「Google でログイン」を使うと、Google からの通知に <strong>qbcgigkrbywjrcwynwue.supabase.co</strong> と表示されることがあります。これはスマスイがログインに使っている認証サービス（Supabase）のドメインです。</p>
+                <p>ログインに心当たりがない場合は、<a href="https://support.google.com/accounts/answer/2590353?hl=ja">Google の案内</a>に沿って、ログインした日時や端末を確認してください。</p>
+            </section>
+            <nav aria-label="スマスイの規約とポリシー">
+                <a href="/privacy_policy.html">プライバシーポリシー</a>
+                <a href="/terms_of_service.html">利用規約</a>
+            </nav>
+            <small>&copy; 2026 スマスイ</small>
         </footer>
         <script>
         // Scroll Reveal Animation
